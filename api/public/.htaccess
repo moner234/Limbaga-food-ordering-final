@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Pass the Authorization header through to PHP (Apache strips it by default)
+RewriteCond %{HTTP:Authorization} .
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+# Send everything that is not a real file (like an uploaded photo) to the API
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [L]

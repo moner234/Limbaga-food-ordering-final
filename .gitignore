@@ -1,0 +1,9 @@
+api/vendor/
+api/.env
+api/public/uploads/menu/*
+!api/public/uploads/menu/.gitkeep
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+*.log
+.DS_Store

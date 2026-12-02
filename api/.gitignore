@@ -1,0 +1,5 @@
+/vendor/
+.env
+/public/uploads/menu/*
+!/public/uploads/menu/.gitkeep
+*.log
